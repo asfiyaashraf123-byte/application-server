@@ -1,41 +1,293 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="A brief description of your webpage">
-  <title>My Website</title>
-  <link rel="stylesheet" href="styles.css">
-</head>
-<body>
 
-  <header>
-    <h1>Welcome to My Website</h1>
-    <nav>
-      <ul>
-        <li><a href="#about">About</a></li>
-        <li><a href="#services">Services</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </nav>
-  </header>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
 
-  <main>
-    <section id="about">
-      <h2>About</h2>
-      <p>This is a sample paragraph introducing your site.</p>
-    </section>
+body {
+    background: #0b1020;
+    color: white;
+}
 
-    <section id="services">
-      <h2>Services</h2>
-      <p>Details about what you offer go here.</p>
-    </section>
-  </main>
+header {
+    height: 85px;
+    padding: 0 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #202a40;
+    position: sticky;
+    top: 0;
+    background: #0b1020;
+    z-index: 100;
+}
 
-  <footer>
-    <p>&copy; 2026 My Website. All rights reserved.</p>
-  </footer>
+.logo {
+    font-size: 28px;
+    font-weight: 800;
+}
 
-  <script src="script.js"></script>
-</body>
-</html>
+.logo span {
+    color: #00d5f5;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+    color: #00d5f5;
+}
+
+.hero {
+    min-height: 90vh;
+    padding: 80px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.welcome {
+    color: #9db8db;
+    letter-spacing: 4px;
+    font-size: 14px;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 5vw, 65px);
+    margin: 30px 0;
+    line-height: 1.2;
+}
+
+.hero h1 span,
+.hero h2 span {
+    color: #00d5f5;
+}
+
+.hero h2 {
+    font-size: 27px;
+    margin-bottom: 25px;
+}
+
+.description {
+    color: #aabbd4;
+    font-size: 17px;
+    line-height: 1.9;
+}
+
+.buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 28px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    padding: 15px 30px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    color: #07101c;
+    background: #00d5f5;
+    border: 2px solid #00d5f5;
+    transition: .3s;
+}
+
+.btn:hover {
+    background: transparent;
+    color: #00d5f5;
+}
+
+.btn-outline {
+    background: transparent;
+    color: #00d5f5;
+}
+
+.social {
+    display: flex;
+    gap: 22px;
+    margin-top: 35px;
+}
+
+.social a {
+    font-size: 25px;
+    color: #00d5f5;
+    text-decoration: none;
+}
+
+.social a:hover {
+    color: white;
+}
+
+.hero-image {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 280px;
+}
+
+.profile-circle {
+    width: 280px;
+    height: 280px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #00d5f5, #0870b9);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 110px;
+    box-shadow: 0 0 60px rgba(0,213,245,.15);
+}
+
+.profile-label {
+    margin-top: -12px;
+    background: #111b30;
+    border: 1px solid #00d5f5;
+    padding: 13px 25px;
+    border-radius: 30px;
+    font-size: 14px;
+}
+
+section:not(.hero) {
+    padding: 90px 8%;
+    scroll-margin-top: 85px;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 36px;
+    margin-bottom: 40px;
+}
+
+.section-title span {
+    color: #00d5f5;
+}
+
+.section-content {
+    max-width: 850px;
+    margin: auto;
+    text-align: center;
+    color: #aabbd4;
+    line-height: 1.9;
+    font-size: 17px;
+}
+
+#about, #training, #career {
+    background: #0e1629;
+}
+
+.card-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card {
+    background: #111b30;
+    border: 1px solid #26344c;
+    border-radius: 12px;
+    padding: 25px;
+    min-width: 150px;
+    text-align: center;
+    transition: .3s;
+}
+
+.card:hover {
+    border-color: #00d5f5;
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    color: #00d5f5;
+    margin-bottom: 10px;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #9db8db;
+    border-top: 1px solid #26344c;
+}
+
+.reveal {
+    opacity: 0;
+    transform: translateY(25px);
+    transition: all .7s ease;
+}
+
+.reveal.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+@media(max-width:850px) {
+
+    header {
+        height: auto;
+        padding: 20px 5%;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 60px 6%;
+    }
+
+    .profile-circle {
+        width: 210px;
+        height: 210px;
+        font-size: 80px;
+    }
+
+    .buttons, .social {
+        justify-content: center;
+    }
+}
+
+@media(max-width:480px) {
+
+    nav {
+        gap: 12px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .hero h2 {
+        font-size: 22px;
+    }
+
+    .description {
+        font-size: 15px;
+    }
+
+    section:not(.hero) {
+        padding: 60px 6%;
+    }
+}
